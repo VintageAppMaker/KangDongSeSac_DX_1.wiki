@@ -13,4 +13,5 @@
 ## 기타정보
 
 - [재택회사 정보](https://github.com/milooy/remote-or-flexible-work-company-in-korea)
--
+- [ 깔끔한 개발자 이력서 ] (https://blog.naver.com/inflearn/222265317258)
+- [ 이력서 모음 ] (https://github.com/9j/awesome-korean-resume?tab=readme-ov-file)
