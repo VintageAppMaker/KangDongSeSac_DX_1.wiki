@@ -1,3 +1,5 @@
+### PM이 모른다는 말을 하는 순간 `신뢰`는 깨진다.
+
 ```mermaid
 classDiagram
       Project <|-- 개발자
