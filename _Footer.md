@@ -21,12 +21,12 @@ classDiagram
       }
       class 기획자{
           + 서비스 기획
-          + UI 기획
+          + UI/UX 기획
           + 제품_서비스_고민()
       }
       class 디자이너{
-          + UX_개발
-          + 사용자_편의성-고민()
+          + UI_Design
+          + UI_퍼블리싱()
       }
       class QA{
           + 제품테스트
