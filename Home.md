@@ -15,3 +15,12 @@
 - [재택회사 정보](https://github.com/milooy/remote-or-flexible-work-company-in-korea)
 - [깔끔한 개발자 이력서](https://blog.naver.com/inflearn/222265317258)
 - [이력서 모음](https://github.com/9j/awesome-korean-resume?tab=readme-ov-file)
+
+## 기획자의 문서(스토리보드)
+
+- [웹기획 문서상식](https://brunch.co.kr/@rats/69#comments)
+- [웹기획 스토리보드 깔금하게 설명한 포스팅](https://blog.naver.com/dailytopic/220954218520)
+    - [위의 문서 템플릿](https://blog.naver.com/dailytopic/220954212732)
+
+- [스토리보드 설명 - 프리모아 - ](https://freemoa-blog.com/360)
+- [웹기획 스토리보드 강의-기획자 데이먼-](https://yslab.kr/148)
