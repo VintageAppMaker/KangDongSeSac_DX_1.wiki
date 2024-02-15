@@ -14,6 +14,8 @@ classDiagram
       Project: + 업무할당()
       Project: + 업무협의()
 
+      PM <|-- Project
+
       class 개발자{
           + 기술책임
           + 기술지원
