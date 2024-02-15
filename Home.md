@@ -28,3 +28,11 @@
 - [스토리보드 설명 - 프리모아 - ](https://freemoa-blog.com/360)
 - [웹기획 스토리보드 강의-기획자 데이먼-](https://yslab.kr/148)
 
+
+## 워드프레스 
+> 비개발자(특히 기획자)가 반드시 워드프레스를 사용해야 하는 이유
+
+1. [워드프레스(Wordpress) 웹사이트 혼자 만들어보기](https://brunch.co.kr/@ggachihani/42)
+2. [워드프레스 기획자의 역할](https://wordpresser.co.kr/4730/)
+3. [기획은 핵심 플러그인을 토대로](https://brunch.co.kr/@oksambari/31)
+4. [전세계 웹사이트의 1/6이 사용하는 워드프레스](http://yejark.com/2020/06/25/why-wordpress/)
