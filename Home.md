@@ -11,18 +11,12 @@
 
 - [프로젝트 매니저와 프로덕트 매니저 차이](https://www.youtube.com/watch?v=pSwnHgh1NzI) 우리는 프로젝트 매니저임!!
 
-## 기획자와 소통
+## 기획자의 소통도구
+
+#### 기획자의 문서상식
+
 - [기능명세서의 중요성](https://minery.tistory.com/8)
 - [스토리보드](https://freemoa-blog.com/883)
-
-## 기타정보
-
-- [재택회사 정보](https://github.com/milooy/remote-or-flexible-work-company-in-korea)
-- [깔끔한 개발자 이력서](https://blog.naver.com/inflearn/222265317258)
-- [이력서 모음](https://github.com/9j/awesome-korean-resume?tab=readme-ov-file)
-
-## 기획자의 문서(스토리보드)
-
 - [웹기획 문서상식](https://brunch.co.kr/@rats/69#comments)
 
 #### StoryBoard
@@ -36,6 +30,14 @@
 #### IA(Inforamtion Architechture)
 
 - [IA 작성법](https://yslab.kr/148)
+
+
+## 기타정보
+
+- [재택회사 정보](https://github.com/milooy/remote-or-flexible-work-company-in-korea)
+- [깔끔한 개발자 이력서](https://blog.naver.com/inflearn/222265317258)
+- [이력서 모음](https://github.com/9j/awesome-korean-resume?tab=readme-ov-file)
+
 
 ## 워드프레스 
 > 비개발자(특히 기획자)가 반드시 워드프레스를 사용해야 하는 이유
