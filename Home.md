@@ -24,12 +24,18 @@
 ## 기획자의 문서(스토리보드)
 
 - [웹기획 문서상식](https://brunch.co.kr/@rats/69#comments)
+
+#### StoryBoard
+
 - [웹기획 스토리보드 깔금하게 설명한 포스팅](https://blog.naver.com/dailytopic/220954218520)
     - [위의 문서 템플릿](https://blog.naver.com/dailytopic/220954212732)
 
 - [스토리보드 설명 - 프리모아 - ](https://freemoa-blog.com/360)
 - [웹기획 스토리보드 강의-기획자 데이먼-](https://yslab.kr/148)
 
+#### IA(Inforamtion Architechture)
+
+- [IA 작성법](https://yslab.kr/148)
 
 ## 워드프레스 
 > 비개발자(특히 기획자)가 반드시 워드프레스를 사용해야 하는 이유
