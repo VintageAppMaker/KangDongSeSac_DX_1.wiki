@@ -10,6 +10,8 @@
 - [마인드맵 시작하기 ](https://github.com/VintageAppMaker/KangDongSeSac_DX_1/wiki/%EB%A7%88%EC%9D%B8%EB%93%9C%EB%A7%B5_%EC%8B%9C%EC%9E%91%ED%95%98%EA%B8%B0)
 
 - [프로젝트 매니저와 프로덕트 매니저 차이](https://www.youtube.com/watch?v=pSwnHgh1NzI) 우리는 프로젝트 매니저임!!
+- [최종 결정자는 핵심만!! - OPPM](https://www.yes24.com/Product/Goods/91091262) 
+
 
 ## 기획자의 소통도구
 
@@ -30,6 +32,10 @@
 #### IA(Inforamtion Architechture)
 
 - [IA 작성법](https://yslab.kr/148)
+
+#### 제안서의 핵심
+- [OPP(One Page Propsal) 포스팅](https://brunch.co.kr/@famelee/54)
+- [OPP(One Page Propsal) 포스팅](https://blog.naver.com/hohohopoison/221847169084)
 
 
 ## 기타정보
