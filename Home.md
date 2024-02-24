@@ -34,8 +34,8 @@
 - [IA 작성법](https://yslab.kr/148)
 
 #### 제안서의 핵심
-- [OPP(One Page Propsal) 포스팅](https://brunch.co.kr/@famelee/54)
-- [OPP(One Page Propsal) 포스팅](https://blog.naver.com/hohohopoison/221847169084)
+- [OPP(One Page Propsal) 포스팅 #1](https://brunch.co.kr/@famelee/54)
+- [OPP(One Page Propsal) 포스팅 #2](https://blog.naver.com/hohohopoison/221847169084)
 
 
 ## 기타정보
